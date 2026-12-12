@@ -1,0 +1,22 @@
+{
+  "efficientnetb0": {
+    "spatial": [
+      7,
+      7,
+      1280
+    ],
+    "layer": "top_activation",
+    "max_error": 6.109476089477539e-07,
+    "samples": 3
+  },
+  "mobilenetv3large": {
+    "spatial": [
+      7,
+      7,
+      960
+    ],
+    "layer": "activation_19",
+    "max_error": 2.980232238769531e-07,
+    "samples": 3
+  }
+}

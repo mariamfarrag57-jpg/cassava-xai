@@ -1,0 +1,11 @@
+outputs/
+mlruns/
+*.db
+.git/
+notebooks/
+tests/
+__pycache__/
+
+data/
+models/*.keras
+*.zip

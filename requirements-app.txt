@@ -1,0 +1,6 @@
+tensorflow-cpu==2.19.1
+keras==3.10.0
+numpy==1.26.4
+scipy>=1.13
+matplotlib>=3.9
+gradio>=5,<6

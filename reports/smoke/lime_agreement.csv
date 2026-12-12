@@ -1,0 +1,8 @@
+index,kind,true,pred,iou_gradcam_lime
+4,correct,cbb,cbb,0.796875
+7,correct,cbsd,cbsd,0.7877231596967473
+14,correct,cgm,cgm,1.0
+25,correct,cmd,cmd,0.3340417995040737
+5,wrong,cbb,cbsd,0.17245119305856832
+10,wrong,cbsd,cbb,0.8777969018932874
+28,wrong,cgm,cbsd,0.8804806755440078

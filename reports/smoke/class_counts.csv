@@ -1,0 +1,7 @@
+label,test,train,val,total
+cbb,2,12,2,16
+cbsd,8,35,8,51
+cgm,4,19,4,27
+cmd,14,66,14,94
+healthy,2,8,2,12
+Total,30,140,30,200

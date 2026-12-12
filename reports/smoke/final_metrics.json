@@ -1,0 +1,147 @@
+{
+  "mode": "smoke",
+  "model": "mobilenetv3large_weighted_seed0",
+  "backbone": "mobilenetv3large",
+  "weighted": true,
+  "seed": 0,
+  "val_macro_f1": 0.3090909090909091,
+  "test": {
+    "macro_precision": 0.3355742296918768,
+    "macro_recall": 0.24285714285714283,
+    "accuracy": 0.23333333333333334,
+    "macro_f1": 0.2021170573492555,
+    "weighted_f1": 0.2809297754189395,
+    "per_class": {
+      "cbb": {
+        "precision": 0.058823529411764705,
+        "recall": 0.5,
+        "f1": 0.10526315789473684,
+        "support": 2
+      },
+      "cbsd": {
+        "precision": 0.2857142857142857,
+        "recall": 0.25,
+        "f1": 0.26666666666666666,
+        "support": 8
+      },
+      "cgm": {
+        "precision": 0.3333333333333333,
+        "recall": 0.25,
+        "f1": 0.2857142857142857,
+        "support": 4
+      },
+      "cmd": {
+        "precision": 1.0,
+        "recall": 0.21428571428571427,
+        "f1": 0.35294117647058826,
+        "support": 14
+      },
+      "healthy": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 2
+      }
+    },
+    "confusion_matrix": [
+      [
+        1,
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        5,
+        2,
+        1,
+        0,
+        0
+      ],
+      [
+        1,
+        2,
+        1,
+        0,
+        0
+      ],
+      [
+        9,
+        1,
+        1,
+        3,
+        0
+      ],
+      [
+        1,
+        1,
+        0,
+        0,
+        0
+      ]
+    ],
+    "macro_auc_ovr": 0.5076361138861138
+  },
+  "efficiency": {
+    "model": "mobilenetv3large_weighted_seed0",
+    "cpu": "Intel64 Family 6 Model 197 Stepping 2, GenuineIntel",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "python": "3.12.0",
+    "tensorflow": "2.19.1",
+    "keras": "3.10.0",
+    "threads": 1,
+    "warmup": 2,
+    "batch": 1,
+    "n": 8,
+    "params": 3001157,
+    "keras_mb": 12.088598251342773,
+    "keras_mean_ms": 2.86711250373628,
+    "keras_median_ms": 2.700599958188832,
+    "keras_std_ms": 0.38666634083161794,
+    "keras_p95_ms": 3.545690019382164,
+    "keras_images_s": 348.78296498545114,
+    "keras_cpu_ms": 2.86711250373628,
+    "keras_accuracy": 0.23333333333333334,
+    "keras_macro_f1": 0.2021170573492555,
+    "tflite_fp32_mb": 11.359466552734375,
+    "tflite_fp32_mean_ms": 0.6932999967830256,
+    "tflite_fp32_median_ms": 0.6845000316388905,
+    "tflite_fp32_std_ms": 0.07753558144108026,
+    "tflite_fp32_p95_ms": 0.822800036985427,
+    "tflite_fp32_images_s": 1442.3770440503247,
+    "tflite_fp32_cpu_ms": 0.6932999967830256,
+    "tflite_fp32_accuracy": 0.23333333333333334,
+    "tflite_fp32_macro_f1": 0.2021170573492555,
+    "tflite_dynint8_mb": 3.1302032470703125,
+    "tflite_dynint8_mean_ms": 1.0305625182809308,
+    "tflite_dynint8_median_ms": 1.0315500549040735,
+    "tflite_dynint8_std_ms": 0.06538830298349853,
+    "tflite_dynint8_p95_ms": 1.1234899517148733,
+    "tflite_dynint8_images_s": 970.3438483946497,
+    "tflite_dynint8_cpu_ms": 1.0305625182809308,
+    "tflite_dynint8_accuracy": 0.2,
+    "tflite_dynint8_macro_f1": 0.17205882352941176
+  },
+  "xai": {
+    "blank_maps": 0,
+    "brightness_cosine": 0.995906392733256,
+    "randomized_cosine": 0.7722478824503282,
+    "valid_brightness_pairs": 30,
+    "valid_randomized_pairs": 17,
+    "background": 0.5776596387227376,
+    "border_ratio": 1.0000000116925587,
+    "n_test_images": 30,
+    "mean_leaf_focus_ratio": 1.0649978305419867,
+    "mean_energy_on_leaf": 0.4223403612772624,
+    "mean_leaf_area": 0.3853352864583333,
+    "share_images_ratio_gt_1": 0.6,
+    "deletion_mean_drop_gradcam": 0.13231700658798218,
+    "deletion_mean_drop_random": 0.05406986176967621,
+    "deletion_flip_rate_gradcam": 0.5333333333333333,
+    "deletion_flip_rate_random": 0.3333333333333333,
+    "leaf_focus_correct": 1.0224546184936611,
+    "leaf_focus_wrong": 1.077945764643651,
+    "lime_mean_iou": 0.6927669613852406,
+    "gradcam_layer": "activation_19"
+  }
+}

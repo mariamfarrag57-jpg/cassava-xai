@@ -1,0 +1,4 @@
+-r requirements.txt
+# Keep JAX imports in TensorFlow Lite compatible with numpy 1.26.
+jax==0.4.38
+jaxlib==0.4.38

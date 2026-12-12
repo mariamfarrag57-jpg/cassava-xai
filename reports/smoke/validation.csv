@@ -1,0 +1,6 @@
+backbone,weighted,seed,run,f1,mean,std
+mobilenetv3large,True,0,mobilenetv3large_weighted_seed0,0.3090909090909091,0.3090909090909091,
+mobilenetv3large,False,0,mobilenetv3large_unweighted_seed0,0.28114630467571644,0.28114630467571644,
+efficientnetb0,True,0,efficientnetb0_weighted_seed0,0.17269841269841268,0.17269841269841268,
+efficientnetb0,False,0,efficientnetb0_unweighted_seed0,0.1641025641025641,0.1641025641025641,
+cnn,False,0,cnn_unweighted_seed0,0.12727272727272726,0.12727272727272726,

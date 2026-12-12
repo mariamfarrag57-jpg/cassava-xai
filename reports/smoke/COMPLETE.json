@@ -1,0 +1,42 @@
+{
+  "mode": "smoke",
+  "selection": {
+    "split": "0b6ace99c5320313331175373206340d61fef25a29a6f9de925ffc053634074f",
+    "champion": "mobilenetv3large_weighted_seed0",
+    "challenger": "mobilenetv3large_unweighted_seed0",
+    "representatives": [
+      "mobilenetv3large_weighted_seed0",
+      "mobilenetv3large_unweighted_seed0",
+      "efficientnetb0_weighted_seed0",
+      "efficientnetb0_unweighted_seed0",
+      "cnn_unweighted_seed0"
+    ],
+    "runs": {
+      "cnn_unweighted_seed0": [
+        "e92f4179f3624530b853d47896b244af",
+        "a7c73a0d2ddddaf6abaecf57a48ff6fef03516c6065e8ff89f22cc34a2ff408e",
+        0.12727272727272726
+      ],
+      "efficientnetb0_weighted_seed0": [
+        "bf92d0f2163944b6b5476bafd4df12cf",
+        "5bb89eb0a004cf1e99aaed0c2995d5d9d2a803ef8ddda8e6ccefb799b1e9bfb8",
+        0.17269841269841268
+      ],
+      "efficientnetb0_unweighted_seed0": [
+        "8d0b114679c649cd93a8aa8f6db9eb3b",
+        "90d784593ccabfb82fb45aa64fd3321c37a098eb1f7624888a5148e626e3e6e2",
+        0.1641025641025641
+      ],
+      "mobilenetv3large_weighted_seed0": [
+        "0c69377b005347c9a515198a18343598",
+        "984634b0f58fc6132011afd773c42984af48aee7d405539173049e5fe5123ded",
+        0.3090909090909091
+      ],
+      "mobilenetv3large_unweighted_seed0": [
+        "33992753dac94d2f86883c604b079fa4",
+        "c353e484ccdfd0dad61c404e040e7fa7d61152d093be9117b788b45c70b96aee",
+        0.28114630467571644
+      ]
+    }
+  }
+}

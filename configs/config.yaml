@@ -1,0 +1,58 @@
+# Single source of truth for every experiment (MLOps: configuration as code).
+# Change values here, not inside the notebook, so each run is reproducible.
+
+project: cassava-xai
+authors: ["Noura Tarek", "Mariam Emad"]
+
+data:
+  tfds_name: "cassava:0.1.0"     # iCassava 2019 (pinned dataset version)
+  data_dir: null                  # null uses data/ for verified TFDS source archive
+  image_size: 224
+  val_frac: 0.15
+  test_frac: 0.15
+  split_seed: 42                  # the split is fixed across all runs
+  class_names: ["cbb", "cbsd", "cgm", "cmd", "healthy"]
+
+augment:                          # training set only, applied after the split
+  flip: true
+  rotation: 0.05                  # fraction of a full turn (about +/- 18 degrees)
+  zoom: 0.10                      # random crop / zoom
+  brightness: 0.15
+  contrast: 0.15
+
+train:
+  batch_size: 32
+  head_epochs: 10
+  head_lr: 1.0e-3
+  finetune_epochs: 30
+  finetune_lr: 1.0e-5
+  unfreeze_fraction: 0.30         # top 30% of backbone layers are unfrozen in stage 2
+  dropout: 0.3
+  early_stopping_patience: 5      # on validation macro F1
+  lr_patience: 2                  # halve LR when val loss stalls for 2 epochs
+  lr_factor: 0.5
+
+experiments:
+  backbones: ["efficientnetb0", "mobilenetv3large"]
+  class_weighting: [true, false]  # scratch CNN always unweighted
+  seeds: [0, 1, 2]
+
+efficiency:
+  warmup: 10
+  n_timing_images: 200            # CPU, batch size 1
+
+xai:
+  n_per_class_correct: 2
+  n_per_class_wrong: 2
+  lime_samples: 1000
+  lime_top_superpixels: 5
+  top_frac: 0.20                  # top-20% Grad-CAM pixels for the deletion and IoU checks
+
+quality_gate:                     # CI fails if the final model is below these
+  min_macro_f1: 0.70
+  min_per_class_f1: 0.40
+  max_model_mb: 40
+  max_cpu_ms: 200
+
+paths:
+  out_dir: "outputs"              # put this on Google Drive in Colab
