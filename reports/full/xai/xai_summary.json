@@ -1,0 +1,22 @@
+{
+  "blank_maps": 0,
+  "brightness_cosine": 0.9996002059340309,
+  "randomized_cosine": 0.6721691121607263,
+  "valid_brightness_pairs": 1414,
+  "valid_randomized_pairs": 197,
+  "background": 0.4641682055029265,
+  "border_ratio": 0.6692967665795064,
+  "n_test_images": 1414,
+  "mean_leaf_focus_ratio": 1.0917765031669306,
+  "mean_energy_on_leaf": 0.5358317944970735,
+  "mean_leaf_area": 0.484166272204161,
+  "share_images_ratio_gt_1": 0.6831683168316832,
+  "deletion_mean_drop_gradcam": 0.3580140471458435,
+  "deletion_mean_drop_random": 0.21013423800468445,
+  "deletion_flip_rate_gradcam": 0.43847241867043846,
+  "deletion_flip_rate_random": 0.2652050919377652,
+  "leaf_focus_correct": 1.0958978226417966,
+  "leaf_focus_wrong": 1.0689184442276267,
+  "lime_mean_iou": 0.18774338449971495,
+  "gradcam_layer": "activation_19"
+}

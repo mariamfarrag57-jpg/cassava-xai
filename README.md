@@ -2,7 +2,7 @@
 
 **Noura Tarek and Mariam Emad** · Selected Topics, Phase 2
 
-The study asks how inverse-frequency weighting changes class performance, how EfficientNetB0 and MobileNetV3-Large compare with a scratch CNN under CPU inference, and whether Grad-CAM highlights plausible symptom regions. The full study requires a GPU. Read [the evidence checklist](PHASE2_CHECKLIST.md) before interpreting any results.
+The study asks how inverse-frequency weighting changes class performance, how EfficientNetB0 and MobileNetV3-Large compare with a scratch CNN under CPU inference, and whether Grad-CAM highlights plausible symptom regions. The full study requires a GPU. Results are in [reports/full](reports/full/README.md) and the evidence map is in [PHASE2_CHECKLIST.md](PHASE2_CHECKLIST.md).
 
 ## Reproduce
 
@@ -14,7 +14,7 @@ python -m pytest -q
 python scripts/run_pipeline.py --smoke
 ```
 
-For Colab use [the final notebook](notebooks/Cassava_Phase2_Noura_Mariam_Final.ipynb) and [the execution and submission guide](RUN_AND_SUBMIT.md). Local full execution requires the explicit flag `--full`. Outputs go into separate smoke and full folders. A smoke run checks wiring only.
+For Colab use [the final notebook](notebooks/Cassava_Phase2_Noura_Mariam_Final.ipynb) and [the execution and submission guide](RUN_AND_SUBMIT.md). On Kaggle (Python 3.13 image) use [the Kaggle runner](notebooks/Cassava_Phase2_Kaggle_Runner.ipynb), which creates a Python 3.12 environment and executes the final notebook. Local full execution requires the explicit flag `--full`. Outputs go into separate smoke and full folders. A smoke run checks wiring only.
 
 ## Data contract
 
@@ -34,6 +34,23 @@ The split approximates 70/15/15 per class with seed 42. Decoded pixel equality a
 
 The YAML config defines training and measurement settings. The notebook and CLI share workflow.py. Tests use temporary stores. GitHub Actions runs the suite and builds the Gradio image. Release thresholds apply when reports/final_metrics.json exists. A failed threshold must be reported and cannot trigger tuning against this holdout.
 
+## Results
+
+Full study: 9,430 images, 224 × 224, five configurations × three seeds, executed on Kaggle (2 × T4). Test set, mean ± SD over three seeds:
+
+| Configuration | Accuracy | Macro F1 |
+|---|---|---|
+| CNN baseline | 0.612 ± 0.024 | 0.300 ± 0.027 |
+| EfficientNetB0, unweighted | 0.828 ± 0.002 | 0.756 ± 0.008 |
+| EfficientNetB0, weighted | 0.760 ± 0.014 | 0.690 ± 0.017 |
+| MobileNetV3-Large, unweighted | **0.849 ± 0.002** | **0.780 ± 0.005** |
+| MobileNetV3-Large, weighted | 0.777 ± 0.010 | 0.717 ± 0.008 |
+
+- Champion `mobilenetv3large_unweighted_seed0` (registered alias `champion`); challenger `efficientnetb0_unweighted_seed2` (alias `challenger`). Both were selected on validation macro F1 only.
+- Class weighting lowered macro F1 in all six paired seeds but raised recall of the smallest class (CBB) by 0.07–0.13.
+- TFLite float32 on one CPU thread: MobileNetV3-Large 11.4 MB, 6.7 ms per image; EfficientNetB0 15.3 MB, 19.5 ms. Conversion kept the test scores. These are CPU measurements, not phone measurements.
+- Grad-CAM: blurring the highlighted region lowered confidence more than a random region (0.36 vs 0.21), but maps from a randomised network remain partly similar (cosine 0.67) and much of the heat falls on background, so the maps are interpreted with caution.
+
 ## Deployment
 
 Mount the verified champion export from a finished full study. On a POSIX shell run the following commands.
@@ -45,6 +62,6 @@ docker run --rm -p 127.0.0.1:7860:7860 -v "$PWD/outputs/full:/app/models:ro" cas
 
 Visit http://localhost:7860. The interface displays research scores and approximate attribution. It has no clinical or agronomic validation. No trained weights are bundled.
 
-## Local verification record
+## Verification record
 
-Python 3.12.0 on Windows CPU passed 32 tests and pip check. The full archive audit is in reports/audit. The five-run smoke study, its exported MLflow columns and limitations are in [reports/smoke](reports/smoke/README.md). The smoke study was executed locally; its saved outputs are in reports/smoke. The notebook is set to full mode and must be re-run on a Colab GPU. The original store, raw run export, cache and weights stay in the local outputs directory and are excluded from the distribution. The full training grid, Google Colab GPU, Docker, GitHub Actions and real phone performance have not been verified.
+The full study was executed on Kaggle (2 × Tesla T4, Python 3.12.16, TensorFlow 2.19.1, Keras 3.10). All 32 tests passed before training, `scripts/verify_study.py` passed on the finished output, and both registered models reloaded with identical predictions. `reports/final_metrics.json` passes the quality gate. The earlier local CPU smoke study remains in [reports/smoke](reports/smoke/README.md) as development evidence only. Docker and real phone performance have not been verified.

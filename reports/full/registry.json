@@ -1,0 +1,19 @@
+{
+  "challenger": {
+    "uri": "models:/CassavaLeafDiseaseClassifier@challenger",
+    "version": 1,
+    "source": "file:///kaggle/working/cassava-xai/outputs/full/artifacts/4437b97ffd704add9d3eae1ce003457e/artifacts/keras",
+    "run_id": "4437b97ffd704add9d3eae1ce003457e",
+    "run": "efficientnetb0_unweighted_seed2",
+    "max_absolute_error": 0.0
+  },
+  "champion": {
+    "uri": "models:/CassavaLeafDiseaseClassifier@champion",
+    "version": 2,
+    "source": "file:///kaggle/working/cassava-xai/outputs/full/artifacts/2e603cd273bc4d019797f2ee476fd7e6/artifacts/keras",
+    "run_id": "2e603cd273bc4d019797f2ee476fd7e6",
+    "run": "mobilenetv3large_unweighted_seed0",
+    "max_absolute_error": 0.0,
+    "export_sha256": "5a09256ba86afa65c12bd8d962f14353462ff102e2f5c6900e042513f9963469"
+  }
+}

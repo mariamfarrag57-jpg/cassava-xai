@@ -1,0 +1,147 @@
+{
+  "mode": "full",
+  "model": "mobilenetv3large_unweighted_seed0",
+  "backbone": "mobilenetv3large",
+  "weighted": false,
+  "seed": 0,
+  "val_macro_f1": 0.7753274123557514,
+  "test": {
+    "macro_precision": 0.7760297905491566,
+    "macro_recall": 0.7808216773151253,
+    "accuracy": 0.8472418670438473,
+    "macro_f1": 0.7779539417190989,
+    "weighted_f1": 0.8479015701537747,
+    "per_class": {
+      "cbb": {
+        "precision": 0.5901639344262295,
+        "recall": 0.6206896551724138,
+        "f1": 0.6050420168067226,
+        "support": 116
+      },
+      "cbsd": {
+        "precision": 0.8404558404558404,
+        "recall": 0.817174515235457,
+        "f1": 0.8286516853932584,
+        "support": 361
+      },
+      "cgm": {
+        "precision": 0.784688995215311,
+        "recall": 0.8497409326424871,
+        "f1": 0.8159203980099502,
+        "support": 193
+      },
+      "cmd": {
+        "precision": 0.9315068493150684,
+        "recall": 0.9203007518796993,
+        "f1": 0.9258698940998488,
+        "support": 665
+      },
+      "healthy": {
+        "precision": 0.7333333333333333,
+        "recall": 0.6962025316455697,
+        "f1": 0.7142857142857143,
+        "support": 79
+      }
+    },
+    "confusion_matrix": [
+      [
+        72,
+        23,
+        7,
+        7,
+        7
+      ],
+      [
+        34,
+        295,
+        9,
+        19,
+        4
+      ],
+      [
+        5,
+        2,
+        164,
+        16,
+        6
+      ],
+      [
+        7,
+        18,
+        25,
+        612,
+        3
+      ],
+      [
+        4,
+        13,
+        4,
+        3,
+        55
+      ]
+    ],
+    "macro_auc_ovr": 0.9582462570587353
+  },
+  "efficiency": {
+    "model": "mobilenetv3large_unweighted_seed0",
+    "cpu": "model name\t: Intel(R) Xeon(R) CPU @ 2.00GHz",
+    "platform": "Linux-6.18.55+-x86_64-with-glibc2.39",
+    "python": "3.12.16",
+    "tensorflow": "2.19.1",
+    "keras": "3.10.0",
+    "threads": 1,
+    "warmup": 10,
+    "batch": 1,
+    "n": 200,
+    "params": 3001157,
+    "keras_mb": 12.088977813720703,
+    "keras_mean_ms": 19.161762049770914,
+    "keras_median_ms": 19.11868249953841,
+    "keras_std_ms": 0.6738927235987058,
+    "keras_p95_ms": 20.396124300168594,
+    "keras_images_s": 52.187267402788535,
+    "keras_cpu_ms": 19.161762049770914,
+    "keras_accuracy": 0.8472418670438473,
+    "keras_macro_f1": 0.7779539417190989,
+    "tflite_fp32_mb": 11.359466552734375,
+    "tflite_fp32_mean_ms": 6.669403009909729,
+    "tflite_fp32_median_ms": 6.64575850169058,
+    "tflite_fp32_std_ms": 0.305757748452653,
+    "tflite_fp32_p95_ms": 7.1960311968723545,
+    "tflite_fp32_images_s": 149.9384575372264,
+    "tflite_fp32_cpu_ms": 6.669403009909729,
+    "tflite_fp32_accuracy": 0.8472418670438473,
+    "tflite_fp32_macro_f1": 0.7779539417190989,
+    "tflite_dynint8_mb": 3.1302032470703125,
+    "tflite_dynint8_mean_ms": 14.148394114890834,
+    "tflite_dynint8_median_ms": 14.107798499026103,
+    "tflite_dynint8_std_ms": 0.5542844060809299,
+    "tflite_dynint8_p95_ms": 15.03859389849822,
+    "tflite_dynint8_images_s": 70.67939950496041,
+    "tflite_dynint8_cpu_ms": 14.148394114890834,
+    "tflite_dynint8_accuracy": 0.842998585572843,
+    "tflite_dynint8_macro_f1": 0.7714701299147008
+  },
+  "xai": {
+    "blank_maps": 0,
+    "brightness_cosine": 0.9996002059340309,
+    "randomized_cosine": 0.6721691121607263,
+    "valid_brightness_pairs": 1414,
+    "valid_randomized_pairs": 197,
+    "background": 0.4641682055029265,
+    "border_ratio": 0.6692967665795064,
+    "n_test_images": 1414,
+    "mean_leaf_focus_ratio": 1.0917765031669306,
+    "mean_energy_on_leaf": 0.5358317944970735,
+    "mean_leaf_area": 0.484166272204161,
+    "share_images_ratio_gt_1": 0.6831683168316832,
+    "deletion_mean_drop_gradcam": 0.3580140471458435,
+    "deletion_mean_drop_random": 0.21013423800468445,
+    "deletion_flip_rate_gradcam": 0.43847241867043846,
+    "deletion_flip_rate_random": 0.2652050919377652,
+    "leaf_focus_correct": 1.0958978226417966,
+    "leaf_focus_wrong": 1.0689184442276267,
+    "lime_mean_iou": 0.18774338449971495,
+    "gradcam_layer": "activation_19"
+  }
+}

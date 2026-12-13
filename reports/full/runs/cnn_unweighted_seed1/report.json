@@ -1,0 +1,89 @@
+{
+  "backbone": "cnn",
+  "weighted": false,
+  "seed": 1,
+  "split": "33d72336c466b98cb0e2fa454710de21b68c223ee391e4573b28ba8bb249b1aa",
+  "run": "cnn_unweighted_seed1",
+  "id": "19f0ace11f574ecf88d3eedf42a1e3e8",
+  "val": {
+    "macro_precision": 0.34433053785869505,
+    "macro_recall": 0.34027606127329124,
+    "accuracy": 0.6091872791519435,
+    "macro_f1": 0.2958131194298859,
+    "weighted_f1": 0.5228711639211628,
+    "per_class": {
+      "cbb": {
+        "precision": 0.5384615384615384,
+        "recall": 0.05982905982905983,
+        "f1": 0.1076923076923077,
+        "support": 117
+      },
+      "cbsd": {
+        "precision": 0.49822695035460995,
+        "recall": 0.778393351800554,
+        "f1": 0.6075675675675676,
+        "support": 361
+      },
+      "cgm": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 193
+      },
+      "cmd": {
+        "precision": 0.684964200477327,
+        "recall": 0.8631578947368421,
+        "f1": 0.7638057218895542,
+        "support": 665
+      },
+      "healthy": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 79
+      }
+    },
+    "confusion_matrix": [
+      [
+        7,
+        83,
+        0,
+        27,
+        0
+      ],
+      [
+        5,
+        281,
+        0,
+        75,
+        0
+      ],
+      [
+        0,
+        66,
+        0,
+        127,
+        0
+      ],
+      [
+        1,
+        90,
+        0,
+        574,
+        0
+      ],
+      [
+        0,
+        44,
+        0,
+        35,
+        0
+      ]
+    ],
+    "macro_auc_ovr": 0.761227913349421
+  },
+  "seconds": 1330.9159834749998,
+  "selected": "head.weights.h5",
+  "hash": "1316ba3f0271587358891a3de58de9b5fe9324cfa1a15c76c13ba738283c48ee",
+  "class_weights": null
+}

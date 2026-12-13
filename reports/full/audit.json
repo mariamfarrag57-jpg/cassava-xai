@@ -1,0 +1,14 @@
+{
+  "missing": 0,
+  "invalid": 0,
+  "corrupt": 0,
+  "total": 9430,
+  "labeled": 9430,
+  "unlabeled": 0,
+  "imbalance": 8.407969639468691,
+  "exact_pairs": 59,
+  "near_pairs": 54,
+  "conflicting_pairs": 54,
+  "conflict_group_images": 60,
+  "identifiers": "Source paths only. Plant, farm, subject and capture IDs unavailable."
+}

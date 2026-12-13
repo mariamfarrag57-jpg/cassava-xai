@@ -1,0 +1,82 @@
+{
+  "config": {
+    "project": "cassava-xai",
+    "authors": [
+      "Noura Tarek",
+      "Mariam Emad"
+    ],
+    "data": {
+      "tfds_name": "cassava:0.1.0",
+      "data_dir": "/kaggle/working/cassava-xai/outputs/data",
+      "image_size": 224,
+      "val_frac": 0.15,
+      "test_frac": 0.15,
+      "split_seed": 42,
+      "class_names": [
+        "cbb",
+        "cbsd",
+        "cgm",
+        "cmd",
+        "healthy"
+      ]
+    },
+    "augment": {
+      "flip": true,
+      "rotation": 0.05,
+      "zoom": 0.1,
+      "brightness": 0.15,
+      "contrast": 0.15
+    },
+    "train": {
+      "batch_size": 32,
+      "head_epochs": 10,
+      "head_lr": 0.001,
+      "finetune_epochs": 30,
+      "finetune_lr": 1e-05,
+      "unfreeze_fraction": 0.3,
+      "dropout": 0.3,
+      "early_stopping_patience": 5,
+      "lr_patience": 2,
+      "lr_factor": 0.5
+    },
+    "experiments": {
+      "backbones": [
+        "efficientnetb0",
+        "mobilenetv3large"
+      ],
+      "class_weighting": [
+        true,
+        false
+      ],
+      "seeds": [
+        0,
+        1,
+        2
+      ]
+    },
+    "efficiency": {
+      "warmup": 10,
+      "n_timing_images": 200
+    },
+    "xai": {
+      "n_per_class_correct": 2,
+      "n_per_class_wrong": 2,
+      "lime_samples": 1000,
+      "lime_top_superpixels": 5,
+      "top_frac": 0.2
+    },
+    "quality_gate": {
+      "min_macro_f1": 0.7,
+      "min_per_class_f1": 0.4,
+      "max_model_mb": 40,
+      "max_cpu_ms": 200
+    },
+    "paths": {
+      "out_dir": "outputs"
+    },
+    "mode": "full"
+  },
+  "archive": "8ae63d2ef7dee0899d252a748523e603f97e2ae7022f103f92fc42a9fce74d95",
+  "version": "0.1.0",
+  "source": "cea57d4b48cf8ab6a7bf40fbe0f820dc8b89347d31b7819e0490aea3be86a8be"
+}

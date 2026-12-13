@@ -1,0 +1,89 @@
+{
+  "backbone": "mobilenetv3large",
+  "weighted": false,
+  "seed": 1,
+  "split": "33d72336c466b98cb0e2fa454710de21b68c223ee391e4573b28ba8bb249b1aa",
+  "run": "mobilenetv3large_unweighted_seed1",
+  "id": "fa8bd34d88a448c2add7d9fd0793459c",
+  "val": {
+    "macro_precision": 0.7639467671823225,
+    "macro_recall": 0.7614301132352457,
+    "accuracy": 0.8296819787985866,
+    "macro_f1": 0.7625407926112608,
+    "weighted_f1": 0.8290588534605099,
+    "per_class": {
+      "cbb": {
+        "precision": 0.6194690265486725,
+        "recall": 0.5982905982905983,
+        "f1": 0.6086956521739131,
+        "support": 117
+      },
+      "cbsd": {
+        "precision": 0.8083333333333333,
+        "recall": 0.8060941828254847,
+        "f1": 0.8072122052704577,
+        "support": 361
+      },
+      "cgm": {
+        "precision": 0.7795698924731183,
+        "recall": 0.7512953367875648,
+        "f1": 0.7651715039577837,
+        "support": 193
+      },
+      "cmd": {
+        "precision": 0.9050445103857567,
+        "recall": 0.9172932330827067,
+        "f1": 0.9111277072442121,
+        "support": 665
+      },
+      "healthy": {
+        "precision": 0.7073170731707317,
+        "recall": 0.7341772151898734,
+        "f1": 0.7204968944099379,
+        "support": 79
+      }
+    },
+    "confusion_matrix": [
+      [
+        70,
+        25,
+        7,
+        10,
+        5
+      ],
+      [
+        29,
+        291,
+        9,
+        24,
+        8
+      ],
+      [
+        3,
+        13,
+        145,
+        26,
+        6
+      ],
+      [
+        8,
+        21,
+        21,
+        610,
+        5
+      ],
+      [
+        3,
+        10,
+        4,
+        4,
+        58
+      ]
+    ],
+    "macro_auc_ovr": 0.9567284290587355
+  },
+  "seconds": 2770.604326809007,
+  "selected": "finetune.weights.h5",
+  "hash": "89ae68c42a2444fdbf4b6e2f10ecb8d5e43c13b61deb8ef2a04b5aa6ff4f306e",
+  "class_weights": null
+}

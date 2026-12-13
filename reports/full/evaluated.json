@@ -1,0 +1,89 @@
+{
+  "split": "33d72336c466b98cb0e2fa454710de21b68c223ee391e4573b28ba8bb249b1aa",
+  "champion": "mobilenetv3large_unweighted_seed0",
+  "challenger": "efficientnetb0_unweighted_seed2",
+  "representatives": [
+    "mobilenetv3large_unweighted_seed0",
+    "efficientnetb0_unweighted_seed2",
+    "mobilenetv3large_weighted_seed0",
+    "efficientnetb0_weighted_seed1",
+    "cnn_unweighted_seed0"
+  ],
+  "runs": {
+    "cnn_unweighted_seed0": [
+      "b8f552205fca4f4eb75617f91d8bc8fe",
+      "f5736c74353df15c81e5a46b88521e58f16f669515983ba87388549e4cf3e2e5",
+      0.32553934625365244
+    ],
+    "cnn_unweighted_seed1": [
+      "19f0ace11f574ecf88d3eedf42a1e3e8",
+      "1316ba3f0271587358891a3de58de9b5fe9324cfa1a15c76c13ba738283c48ee",
+      0.2958131194298859
+    ],
+    "cnn_unweighted_seed2": [
+      "cb51ffb9ac8c4b269c6ee67d661a208a",
+      "f751c407f74bbc4cdf6d77f76b1a664bbd2e9cecc341e4f656f779ca200d3aa5",
+      0.2728778467908903
+    ],
+    "efficientnetb0_weighted_seed0": [
+      "91c63ecd8be0492f9406a3f7ab623bc3",
+      "4957838ed04e76a8289d4a252060a25ad654f4854c69ea4efcc1fa2f9994cec7",
+      0.6835370226103059
+    ],
+    "efficientnetb0_weighted_seed1": [
+      "e042575de80148c985ba91887ffc5289",
+      "0f029c45e13a0c39af6b30249554e59785bfc8fde5c1de9fa3f9cbee0cb73d81",
+      0.6914344386491427
+    ],
+    "efficientnetb0_weighted_seed2": [
+      "e36ceca83bc6489aa492fee1759a8e5d",
+      "a6468d3e624574a981b1121f472addd07eaa3ea85c06b34389bd0d822c5493ee",
+      0.6704818577138418
+    ],
+    "efficientnetb0_unweighted_seed0": [
+      "5e226caea44b4a2e893679e30cf35d1e",
+      "96cdd54cc6db8aa3f082fdcaa5feb7ea2e1f1ae62e60870398989e30645e16ae",
+      0.7383866211301169
+    ],
+    "efficientnetb0_unweighted_seed1": [
+      "14a7f81562f744e9abfe53887760ba36",
+      "883bce9209c60d8a22326a323dce9c080777abb3e06915053a0ee47fd2c5e3cc",
+      0.7392358980496957
+    ],
+    "efficientnetb0_unweighted_seed2": [
+      "4437b97ffd704add9d3eae1ce003457e",
+      "a553946cefb91246128669625694d651e629091e0c472951644312bbc8921b4f",
+      0.7458222151409094
+    ],
+    "mobilenetv3large_weighted_seed0": [
+      "8bfdbd52c5004a81aa27d1652245f274",
+      "064f23ff588fabd08cbc6f9625b8dd72b431ef356e59444df5aaa2e886ecb355",
+      0.72525250884313
+    ],
+    "mobilenetv3large_weighted_seed1": [
+      "191da3f3951b4c0f9a34cb554662ab1b",
+      "3a2ab1e6d57cb1b56b127f014602caef09f93a45be36d9f2f816eac8a9ad0cb2",
+      0.721784142767343
+    ],
+    "mobilenetv3large_weighted_seed2": [
+      "eb308f111b6c4a2bb750749598cdd1d9",
+      "7d3e352d14f6c90fa1aa1bcc988c50bbcd6f769d3ac5bf0b20a28cfe0a4ecd03",
+      0.7025344120314746
+    ],
+    "mobilenetv3large_unweighted_seed0": [
+      "2e603cd273bc4d019797f2ee476fd7e6",
+      "340ebdc32cd21e3c3c20090a047f0510172bbb57d913de3937fabea06ae0fad4",
+      0.7753274123557514
+    ],
+    "mobilenetv3large_unweighted_seed1": [
+      "fa8bd34d88a448c2add7d9fd0793459c",
+      "89ae68c42a2444fdbf4b6e2f10ecb8d5e43c13b61deb8ef2a04b5aa6ff4f306e",
+      0.7625407926112608
+    ],
+    "mobilenetv3large_unweighted_seed2": [
+      "f88677274ca440818d296b476b325c32",
+      "18e037747c8e2c3a185d8e11f4caa47385660304739eb35a46429f4e933faaa1",
+      0.7745152967329743
+    ]
+  }
+}
