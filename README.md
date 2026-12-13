@@ -42,14 +42,14 @@ Full study: 9,430 images, 224 × 224, five configurations × three seeds, execut
 |---|---|---|
 | CNN baseline | 0.612 ± 0.024 | 0.300 ± 0.027 |
 | EfficientNetB0, unweighted | 0.828 ± 0.002 | 0.756 ± 0.008 |
-| EfficientNetB0, weighted | 0.760 ± 0.014 | 0.690 ± 0.017 |
-| MobileNetV3-Large, unweighted | **0.849 ± 0.002** | **0.780 ± 0.005** |
+| EfficientNetB0, weighted | 0.760 ± 0.013 | 0.690 ± 0.017 |
+| MobileNetV3-Large, unweighted | **0.849 ± 0.002** | **0.779 ± 0.005** |
 | MobileNetV3-Large, weighted | 0.777 ± 0.010 | 0.717 ± 0.008 |
 
 - Champion `mobilenetv3large_unweighted_seed0` (registered alias `champion`); challenger `efficientnetb0_unweighted_seed2` (alias `challenger`). Both were selected on validation macro F1 only.
-- Class weighting lowered macro F1 in all six paired seeds but raised recall of the smallest class (CBB) by 0.07–0.13.
-- TFLite float32 on one CPU thread: MobileNetV3-Large 11.4 MB, 6.7 ms per image; EfficientNetB0 15.3 MB, 19.5 ms. Conversion kept the test scores. These are CPU measurements, not phone measurements.
-- Grad-CAM: blurring the highlighted region lowered confidence more than a random region (0.36 vs 0.21), but maps from a randomised network remain partly similar (cosine 0.67) and much of the heat falls on background, so the maps are interpreted with caution.
+- Class weighting lowered macro F1 in all six paired seeds but raised the recall of the two smallest classes (healthy +0.076 to +0.127, CBB +0.069 to +0.129), with a larger loss in precision.
+- TFLite float32 on one CPU thread: MobileNetV3-Large 11.36 MB, 6.7 ms per image; EfficientNetB0 15.31 MB, 19.5 ms. Conversion kept the test scores. These are CPU measurements, not phone measurements.
+- Grad-CAM: blurring the highlighted region lowered confidence more than a random region (0.36 vs 0.21), but after weight randomisation the 197 non-blank maps (of 1,414) remain partly similar (cosine 0.67) and much of the heat falls on background, so the maps are interpreted with caution.
 
 ## Deployment
 
