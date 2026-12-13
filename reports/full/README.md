@@ -11,7 +11,7 @@ Outputs of the full run (`MODE="full"`): all 9,430 labelled images at 224 × 224
 | `history/` | Epoch-by-epoch training history |
 | `registry.json`, `mlflow_runs.csv` | Model Registry (champion, challenger) and the exported MLflow run table |
 | `xai/` | Grad-CAM examples, stability and randomisation checks, LIME agreement, and our manual review (`review.csv`) |
-| `efficiency/`, `efficiency_all.csv`, `tradeoff.png` | CPU latency and size for Keras and TFLite (float32 and dynamic-range int8) |
+| `efficiency/`, `efficiency_all.csv`, `tradeoff.png` | CPU latency and size for Keras and TFLite (float32 and dynamic-range quantisation), measured on a server CPU |
 | `final_metrics.json` | Champion test metrics and efficiency (also used by the CI quality gate) |
 
 The MLflow database and model weights are not stored in Git.

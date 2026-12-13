@@ -36,7 +36,7 @@ The YAML config defines training and measurement settings. The notebook and CLI 
 
 ## Results
 
-Full study: 9,430 images, 224 × 224, five configurations × three seeds, executed on Kaggle (2 × T4). Test set, mean ± SD over three seeds:
+Full study: 9,430 images, 224 × 224, five configurations (an unweighted CNN baseline and EfficientNetB0 and MobileNetV3-Large with and without class weights) × three seeds = 15 runs, executed on Kaggle (2 × T4). The duplicate-aware grouped split prevents leakage of detected exact and near duplicates; plant-level independence cannot be guaranteed because the data has no plant or farm IDs. Test set, mean ± SD over three seeds:
 
 | Configuration | Accuracy | Macro F1 |
 |---|---|---|
@@ -48,7 +48,7 @@ Full study: 9,430 images, 224 × 224, five configurations × three seeds, execut
 
 - Champion `mobilenetv3large_unweighted_seed0` (registered alias `champion`); challenger `efficientnetb0_unweighted_seed2` (alias `challenger`). Both were selected on validation macro F1 only.
 - Class weighting lowered macro F1 in all six paired seeds but raised the recall of the two smallest classes (healthy +0.076 to +0.127, CBB +0.069 to +0.129), with a larger loss in precision.
-- TFLite float32 on one CPU thread: MobileNetV3-Large 11.36 MB, 6.7 ms per image; EfficientNetB0 15.31 MB, 19.5 ms. Conversion kept the test scores. These are CPU measurements, not phone measurements.
+- TFLite float32 on one server CPU thread: MobileNetV3-Large 11.36 MB, 6.7 ms per image; EfficientNetB0 15.31 MB, 19.5 ms. Conversion kept the test scores. These are CPU measurements, not phone measurements.
 - Grad-CAM: blurring the highlighted region lowered confidence more than a random region (0.36 vs 0.21), but after weight randomisation the 197 non-blank maps (of 1,414) remain partly similar (cosine 0.67) and much of the heat falls on background, so the maps are interpreted with caution.
 
 ## Deployment
