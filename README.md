@@ -2,7 +2,7 @@
 
 **Noura Tarek and Mariam Emad** · Selected Topics, Phase 2
 
-The study asks how inverse-frequency weighting changes class performance, how EfficientNetB0 and MobileNetV3-Large compare with a scratch CNN under CPU inference, and whether Grad-CAM highlights plausible symptom regions. The full study requires a GPU. Results are in [reports/full](reports/full/README.md) and the evidence map is in [PHASE2_CHECKLIST.md](PHASE2_CHECKLIST.md).
+The study asks how inverse-frequency weighting changes class performance, how EfficientNetB0 and MobileNetV3-Large compare with a scratch CNN under CPU inference, and whether Grad-CAM highlights plausible symptom regions. The full study requires a GPU. Results are in [reports/full](reports/full/README.md).
 
 ## Reproduce
 
