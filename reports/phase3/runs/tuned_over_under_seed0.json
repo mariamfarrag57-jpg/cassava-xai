@@ -1,0 +1,17 @@
+{
+  "config": "tuned_over_under",
+  "seed": 0,
+  "strategy": "over_under",
+  "params": {
+    "head_lr": 0.00032555004569290353,
+    "finetune_lr": 8.958675161770641e-05,
+    "unfreeze_fraction": 0.5195704645540417,
+    "dropout": 0.48960971289786565,
+    "n_layers": 2,
+    "units": 256
+  },
+  "val_macro_f1": 0.8071918101428347,
+  "epochs": 25,
+  "train_images": 7500,
+  "minutes": 9.208438634872437
+}

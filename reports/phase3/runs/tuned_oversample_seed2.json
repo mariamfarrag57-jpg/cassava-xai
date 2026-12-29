@@ -1,0 +1,17 @@
+{
+  "config": "tuned_oversample",
+  "seed": 2,
+  "strategy": "oversample",
+  "params": {
+    "head_lr": 0.00032555004569290353,
+    "finetune_lr": 8.958675161770641e-05,
+    "unfreeze_fraction": 0.5195704645540417,
+    "dropout": 0.48960971289786565,
+    "n_layers": 2,
+    "units": 256
+  },
+  "val_macro_f1": 0.8191275191139733,
+  "epochs": 31,
+  "train_images": 9284,
+  "minutes": 13.645497222741445
+}

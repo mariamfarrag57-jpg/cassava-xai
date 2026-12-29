@@ -1,0 +1,5 @@
+{
+  "lime_r2": 0.5542563539166553,
+  "iou_lime_gradcam": 0.12442359691593818,
+  "drop_when_lime_area_greyed": 0.15999986171722413
+}

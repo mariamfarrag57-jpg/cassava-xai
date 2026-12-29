@@ -1,0 +1,26 @@
+{
+  "champion": "tuned_oversample_seed2",
+  "validation": {
+    "mean": {
+      "tuned_oversample": 0.8126,
+      "tuned_over_under": 0.8018,
+      "tuned": 0.7998,
+      "tuned_undersample": 0.7889,
+      "phase2_reference": 0.7597
+    },
+    "std": {
+      "tuned_oversample": 0.0061,
+      "tuned_over_under": 0.0054,
+      "tuned": 0.0022,
+      "tuned_undersample": 0.0135,
+      "phase2_reference": 0.0018
+    },
+    "max": {
+      "tuned_oversample": 0.8191,
+      "tuned_over_under": 0.8072,
+      "tuned": 0.8022,
+      "tuned_undersample": 0.8008,
+      "phase2_reference": 0.761
+    }
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "config": "phase2_reference",
+  "seed": 1,
+  "strategy": "none",
+  "params": {
+    "head_lr": 0.001,
+    "finetune_lr": 1e-05,
+    "unfreeze_fraction": 0.3,
+    "dropout": 0.3,
+    "n_layers": 0,
+    "units": 0
+  },
+  "val_macro_f1": 0.7576335623332296,
+  "epochs": 34,
+  "train_images": 6598,
+  "minutes": 10.310065488020578
+}
